@@ -6,16 +6,18 @@
     <title>Martinito Portfolio</title>
     <link rel="stylesheet" href="home.css" />
   </head>
+  
+
   <body>
     <header class="header-1">
       <div class="nav-container">
         <h1>Kristan's Portofolio</h1>
-        <nav>
-        <li><a href="#aboutme"> About Me</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#techstack"> Tech Stack</a></li>
-        <li><a href="#project">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <nav class="nav-bar">
+        <a href="#aboutme">About Me</a>
+        <a href="#experience">Experience</a>
+        <a href="#techstack"> Tech Stack</a>
+        <a href="#project">Projects</a>
+        <a href="#contact">Contact</a>
         </nav>
       </div>
     </header>
@@ -45,28 +47,7 @@
             challenge me to think critically and creatively. Building
             applications from concept to deployment has helped me understand not
             only the technical side of development but also the importance of
-            planning, collaboration, and attention to detail. I take pride in
-            debugging complex issues and refining solutions until they are both
-            functional and efficient. Collaboration is something I value highly.
-            I appreciate constructive feedback and see it as a powerful tool for
-            growth. Working with other developers has strengthened my
-            communication skills and taught me how to contribute effectively
-            within a team environment. I strive to be dependable, proactive, and
-            open-minded in every project I am part of. I am continuously
-            expanding my skill set by exploring new technologies, frameworks,
-            and tools. Whether it’s improving my understanding of backend logic,
-            enhancing frontend interactivity, or optimizing database
-            performance, I remain committed to becoming a well-rounded
-            developer. I dedicate time to self-learning, building side projects,
-            and staying up to date with industry trends. Beyond technical
-            skills, I bring persistence, adaptability, and a strong work ethic.
-            I am comfortable stepping outside my comfort zone, asking questions,
-            and tackling unfamiliar challenges. I believe growth comes from
-            consistent effort, curiosity, and resilience. My long-term goal is
-            to evolve into a skilled and versatile software developer who builds
-            scalable, efficient, and meaningful applications that create real
-            value. Every line of code I write is a step toward that goal.
-          </p>
+            planning, collaboration, and attention to detail. 
         </section>
       </div>
     </header2>
@@ -87,9 +68,7 @@
         practices and version-controlled all projects using Git. Debugged and
         optimized application performance to improve efficiency and user
         experience. Deployed applications to cloud platforms and managed basic
-        CI/CD workflows. Through these experiences, I developed a strong
-        understanding of application architecture, RESTful APIs, database
-        management, and collaborative workflows.
+        CI/CD workflows. 
       </p>
     </header3>
 
@@ -98,18 +77,35 @@
     <section class="techstack" id="techstack">
         <h4>Tech Stack</h4>
         <ul class="tech">
-            <li>Laravel</li>
-            <li>React</li>
-            <li>Node.js</li>
-            <li>MySQL</li>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
+            <a>Laravel</a>
+            <a>React</a>
+            <a>JavaScript</a>
+            <a>Node.js</a>
+            <a>MySQL</a>
         </ul>
 </section>
 
+<div class="project" id="project">
+    <article class="proj-1">
+    <h2> PROJECT 1</h2>
+    <p>WALA PA</p>
+    </article>
 
-<section class="contact" id="contact">
+    <article  class="proj-2">
+    <h2> PROJECT 2</h2>
+    <p>WALA PA</p>
+    </article>
+
+    <article  class="proj-3">
+    <h2> PROJECT 3</h2>
+    <p>WALA PA</p>
+    </article>
+
+</div>
+
+
+<div class="contact" id="contact">
+  <form class="contact-me">
     <h1>Contact Me</h1>
 
     <label>
@@ -126,8 +122,16 @@
         <button>Send Message</button>
         <btn type="submit" btn="btn-primary"/>
     </label>
-    
-</section>
+  </form>
+
+  </div>
+
+  <footer class="footer-site">
+     <div class="footer-container">
+     <small id="yearText" ><span id="year">© </span> Kristan C. Martinito. All rights reserved.
+      </small>
+     </div>
+  </footer>
     
   </body>
 </html>
