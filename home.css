@@ -1,0 +1,265 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  margin: 0;
+  padding: 0;
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+.header-1 {
+  background: #1e293b;
+  padding: 0.8rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #334155;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-container h1 {
+  font-size: 1.3rem;
+  color: #f8fafc;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-bar a {
+  margin-left: 1.2rem;
+  text-decoration: none;
+  color: #94a3b8;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.nav-bar a:hover {
+  color: #22d3ee;
+}
+
+.hero-containter {
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem 2rem 1rem;
+  text-align: center;
+}
+
+.hero-containter h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  color: #3b82f6;
+}
+
+.hero-containter p {
+  font-size: 1.1rem;
+  color: #94a3b8;
+}
+
+.hero,
+.experience,
+.techstack,
+.project,
+.contact {
+  max-width: 900px;
+  margin: 2rem auto 0 auto;
+  padding: 1.8rem 1.5rem;
+  background: #1e293b;
+  border-radius: 14px;
+  border: 1px solid #334155;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+#aboutme,
+#experience,
+#techstack,
+#project,
+#contact {
+  scroll-margin-top: 100px;
+}
+
+h2, h3, h4, h5 {
+  margin-bottom: 1rem;
+  color: #3b82f6;
+}
+
+.about-me {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #cbd5e1;
+}
+
+.experience ul {
+  padding-left: 1.2rem;
+  margin-top: 0.8rem;
+}
+
+.experience li {
+  margin-bottom: 0.4rem;
+  color: #cbd5e1;
+}
+
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0;
+  margin: 0;
+}
+
+.tech li {
+  list-style: none;
+  background: #0f172a;
+  color: #22d3ee;
+  border: 1px solid #334155;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.tech li:hover {
+  border-color: #3b82f6;
+}
+
+.tech li img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding-top: 1rem;
+}
+
+.project article {
+  background: #0f172a;
+  padding: 0;
+  border-radius: 12px;
+  color: #f8fafc;
+  font-size: 1rem;
+  border: 1px solid #334155;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  transition: all 0.25s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.project article:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 15px 40px rgba(59, 130, 246, 0.3);
+}
+
+.project article .project-image {
+  width: 100%;
+  height: 260px;                   
+  overflow: hidden;
+  background: #0d1117;
+}
+
+.project article .project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.project article:hover .project-image img {
+  transform: scale(1.04);          
+}
+
+.project article .project-content {
+  padding: 1.2rem 1.2rem 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .project article .project-image {
+    height: 240px;                
+  }
+}
+
+.contact-me {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.contact-me label {
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.contact-me input,
+.contact-me textarea {
+  padding: 0.6rem;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  background: #0f172a;
+  color: #f8fafc;
+  transition: border 0.2s ease;
+}
+
+.contact-me input:focus,
+.contact-me textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.contact-me button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.contact-me button:hover {
+  background: #2563eb;
+}
+
+.footer-site {
+  background: #1e293b;
+  color: #94a3b8;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  border-top: 1px solid #334155;
+}
